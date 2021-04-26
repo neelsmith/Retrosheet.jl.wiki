@@ -21,3 +21,6 @@
     - `david004,Davidson,Daniel,L,L,ANA,P`
 
 
+## Other
+
+For useful ways to aggregate and split retrosheet data, see [https://github.com/chadwickbureau/retrosplits](https://github.com/chadwickbureau/retrosplits).
