@@ -13,4 +13,11 @@
 2.  `YYYY`.EB[NA] Box score files (documented [here](https://www.retrosheet.org/boxfile.txt)).  Each file has data for one league for one season.
 3. `YYYY`LL.ED[NA] "Deduced" play/event records.  Same format as event/play files.
 
+## Notes on chadwick data repository
+
+- `YYYY`SKED.txt is full year's schedule for both leagues. Example record:
+    - `"20160404","0","Mon","BOS","AL",1,"CLE","AL",1,"D","Cold","20160405"`
+- `XXXYYYY`.ROS is team roster for year.  Example record:
+    - `david004,Davidson,Daniel,L,L,ANA,P`
+
 
