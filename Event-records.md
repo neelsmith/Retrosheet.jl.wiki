@@ -13,15 +13,16 @@ Each play record has 7 fields.
 5. The fifth field is of variable length and contains all pitches to this batter in this plate appearance and is described below. If pitches are unknown, this field is left empty, nothing is between the commas.
 6. The sixth field describes the play or event that occurred.
 
-
-    play,5,1,ramir001,00,,S8.3-H;1-2
+```
+play,5,1,ramir001,00,,S8.3-H;1-2
+```
 
 A play record ending in a number sign, #, indicates that there is some uncertainty in the play. Occasionally, a com record may follow providing additional information. A play record may also contain exclamation points, "!" indicating an exceptional play and question marks "?" indicating some uncertainty in the play. These characters can be safely ignored.
 
     play,3,1,kearb001,??,,PB.2-3#
     com,"Not sure if PB, may have been balk"
 
-The event is the most complex of all the fields and is described in detail on retro sheet site.
+The event is the most complex of all the fields and is described in detail on retro sheet site [here](https://www.retrosheet.org/eventfile.htm#5)
 
 
 
