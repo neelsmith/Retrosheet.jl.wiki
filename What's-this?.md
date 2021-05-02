@@ -16,4 +16,4 @@
 `146(1)3/GDP`
 
 
-` K/C`
+` K/C` K with called third strike
