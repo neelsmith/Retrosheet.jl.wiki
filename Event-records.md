@@ -1,3 +1,5 @@
+[retrosheet.org docs](https://www.retrosheet.org/eventfile.htm)
+
 ## `info` records
 
 
