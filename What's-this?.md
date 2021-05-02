@@ -13,7 +13,7 @@
 `5(2)/FO#` Force out by third baseman, covering home  (but uncertain `#`)?
 
 
-`146(1)3/GDP`
+`146(1)3/GDP` ground ball double play, pitcher to second to short -- making putout on runner from first - to first base
 
 
 ` K/C` K with called third strike
