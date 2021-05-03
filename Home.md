@@ -9,7 +9,7 @@
 - [[IDs for game record files|Game IDs for play by play game records]]
 - [[Event records]]
 
-### Play events
+Play events
 
 - [[Hit modifiers]]
 
