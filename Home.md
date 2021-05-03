@@ -9,6 +9,10 @@
 - [[IDs for game record files|Game IDs for play by play game records]]
 - [[Event records]]
 
+### Play events
+
+- [[Hit modifiers]]
+
 ## Other
 
 For useful ways to aggregate and split retrosheet data, see [https://github.com/chadwickbureau/retrosplits](https://github.com/chadwickbureau/retrosplits).
