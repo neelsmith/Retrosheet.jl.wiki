@@ -10,7 +10,7 @@
 `46(1)3/GDP.2-3` 4-6-3 groundball double play;  runner on 1st put out by shortstop, runner on second advances to third.
 
 
-`5(2)/FO#` Force out by third baseman, covering home  (but uncertain `#`)?
+`5(2)/FO#` Force out by third baseman on runner from second (but uncertain `#`)?
 
 
 `146(1)3/GDP` ground ball double play, pitcher to second to short -- making putout on runner from first - to first base
