@@ -2,7 +2,7 @@
 ## Schedules
 
 - [[Schedule files]]
-- [[Chadwick repository]]
+- [[File names in Chadwick repository|Chadwick repository]]
 
 ## Game records
 
