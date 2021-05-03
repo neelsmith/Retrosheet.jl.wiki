@@ -5,7 +5,7 @@
 
 ## Game records
 
-- [[YO stuff |Game IDs for play by play game records]]
+- [[IDs for game record files|Game IDs for play by play game records]]
 - [[Event records]]
 
 ## Other
