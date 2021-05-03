@@ -7,7 +7,7 @@
 `E1/TH.1-2;B-1` Error by pitcher, batter reaches 1st.
 
 
-`46(1)3/GDP.2-3` 
+`46(1)3/GDP.2-3` 4-6-3 groundball double play;  runner on 1st put out by shortstop, runner on second advances to third.
 
 
 `5(2)/FO#` Force out by third baseman, covering home  (but uncertain `#`)?
