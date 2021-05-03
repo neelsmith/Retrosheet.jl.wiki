@@ -15,7 +15,7 @@
 
 `PO1(13)`
 
-`54(1)/FO/G.B-1`
+`54(1)/FO/G.B-1` Ground ball forces runner from first, 5-4; batter safe at first.
 
 
 `146(1)3/GDP` ground ball double play, pitcher to second to short -- making putout on runner from first - to first base
