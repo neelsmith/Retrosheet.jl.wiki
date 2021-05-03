@@ -1,3 +1,5 @@
+COPIED FROM RETROSHEET DOCS
+
 # Event advances
 
 
