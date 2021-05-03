@@ -8,6 +8,7 @@
 
 - [[IDs for game record files|Game IDs for play by play game records]]
 - [[Event records]]
+- [[Lineups and substitutions|Player]]
 
 Play events:
 
