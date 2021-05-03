@@ -1,7 +1,7 @@
 
 ## Schedules
 
-[[Schedule files]]
+- [[Schedule files]]
 
 ## Game records
 
